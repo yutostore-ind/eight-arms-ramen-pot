@@ -9,7 +9,8 @@ import os
 import shutil
 from pathlib import Path
 
-MAX_BYTES = 1_048_576
+MAX_BYTES = 1_048_576  # 1 MiB gate limit
+EXPECTED_SIZE = (1024, 1024)  # gate dimensions, baked into entry.jpg
 
 
 def main() -> None:
